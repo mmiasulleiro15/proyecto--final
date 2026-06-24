@@ -1,0 +1,86 @@
+:root {
+    --color-claro: #ffffff;
+    --color-primario: #a5a58d;
+}
+
+.titulo {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 24px 64px;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+nav a {
+    color: var(--color-claro);
+    margin: 0 12px;
+    font-weight: bold;
+    padding: 4px 8px;
+}
+
+nav a:hover {
+
+    color: white;
+    border-bottom: 2px solid white;
+    background-color: #b0c4b1;
+    border-color: #b0c4b1;
+}
+
+body {
+    background-color: #dedbd2;
+}
+
+.Produ {
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+    color: #a5a58d;
+    font-size: 50px;
+}
+
+.Palo {
+    color: #a5a58d;
+}
+
+.Fundaas {
+    color: #a5a58d;
+}
+
+.Bolso {
+    color: #a5a58d;
+}
+
+.Cani {
+    color: #a5a58d;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+a {
+    color: var(--color-primario);
+    text-decoration: none;
+}
+
+p {
+    color: white;
+}
+
+h2 {
+    color: #a5a58d;
+}
+
+.titu {
+    color: #a5a58d;
+}
+
+.logo {
+    border-radius: 95px;
+}
+.imagen-1{
+    display: flex;
+    justify-content: center;
+}
